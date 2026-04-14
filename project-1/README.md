@@ -29,6 +29,6 @@ hello : 2
 
 Open your terminal and navigate to the project folder:
 
-git clone :
+git clone : https://github.com/abasopu/Anele.git
 cd project-1
 python3 app.py

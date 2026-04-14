@@ -21,6 +21,6 @@ Returns True if all letters are present, otherwise False
 
 Open your terminal and navigate to the project folder:
 
-git clone :
+git clone : https://github.com/abasopu/Anele.git
 cd project-3
 python3 app.py

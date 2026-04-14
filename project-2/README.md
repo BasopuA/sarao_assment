@@ -18,6 +18,6 @@ process(self, x: float) -> float: Processes a new value x, adds it to the buffer
 
 Open your terminal and navigate to the project folder:
 
-git clone :
+git clone : https://github.com/abasopu/Anele.git
 cd project-2
 python3 app.py

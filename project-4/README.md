@@ -23,6 +23,6 @@ add_one_list(self) -> List[int]: Adds 1 to each number in the list, with wraparo
 
 Open your terminal and navigate to the project folder:
 
-git clone :
+git clone : https://github.com/abasopu/Anele.git
 cd project-4
 python3 app.py

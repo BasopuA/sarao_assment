@@ -1,11 +1,6 @@
 # Anele
 
 # Software Engineering Challenges
-## Description
-
-This repository contains solutions to four software engineering challenges designed to test various programming skills,
-such as object-oriented design, algorithm optimization, and mathematical computations. The projects are implemented in Python, 
-though the solutions can be adapted to other languages.
 
 ## Projects:
 ## Frequently Used Words
